@@ -1,18 +1,3 @@
-# Isuru Perera
+<a href="https://medium.com/@isuru-perera"><img src="assets/profile.svg" width="100%" alt="Isuru Perera. Simplifying complexity. Engineer with 6+ years of Python and AWS, turning problems into solutions people can trust. Always learning. Always shipping. Tech stack: Python, Node.js, Django, FastAPI, Flask, React, Next.js, PostgreSQL, Redis, AWS, Docker, Terraform, LangChain, MCP."></a>
 
-**[Simplifying Complexity (Python & AWS Enthusiast)](https://medium.com/@isuru-perera)**
-
-I'm an engineer who solves problems by turning complex things into simple ones.
-
-6+ years of Python and AWS, turning problems into solutions people can trust.<br>
-Always learning. Always shipping.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/isuru-perera-a4b990167/)
-
-### Tech stack
-
-**Languages** · Python, JavaScript, Node.js<br>
-**Frameworks** · Django, FastAPI, Flask, Express.js, React, Next.js<br>
-**Data** · PostgreSQL, MySQL, Redis, Redshift, DynamoDB<br>
-**Cloud** · AWS, Docker, Terraform, GitHub Actions<br>
-**AI** · OpenAI, LangChain, LangGraph, MCP
+[LinkedIn](https://www.linkedin.com/in/isuru-perera-a4b990167/) &nbsp;·&nbsp; [Medium](https://medium.com/@isuru-perera)
